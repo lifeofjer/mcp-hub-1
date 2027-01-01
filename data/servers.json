@@ -30,6 +30,16 @@
     "official": true
   },
   {
+    "id": "altworthy",
+    "name": "Altworthy MCP",
+    "description": "Gmail などの代替サービスを探し、運営会社や料金、ライセンスを出典付きで比較できます。",
+    "category": "research",
+    "tags": ["search", "software", "alternatives", "free"],
+    "github_url": "https://github.com/robertkeus/altworthy-mcp",
+    "free": true,
+    "official": true
+  },
+  {
     "id": "filesystem",
     "name": "Filesystem MCP",
     "description": "ローカルファイルの読み書き操作。",
